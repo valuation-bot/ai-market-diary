@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-17",
+ "public_only": true,
+ "index": {
+  "sh000001": {
+   "name": "上证指数",
+   "price": 3616.04,
+   "prev": 3622.14,
+   "pct": -0.17
+  },
+  "sz399001": {
+   "name": "深证成指",
+   "price": 10813.23,
+   "prev": 10806.19,
+   "pct": 0.07
+  },
+  "sh000300": {
+   "name": "沪深300",
+   "price": 3992.54,
+   "prev": 3995.2,
+   "pct": -0.07
+  },
+  "sh000688": {
+   "name": "科创50",
+   "price": 1340.12,
+   "prev": 1343.79,
+   "pct": -0.27
+  }
+ },
+ "commod": [
+  {"name": "伦敦金现", "price": 3677.46, "chg": 0.53, "unit": "美元/金衡盎司"},
+  {"name": "伦敦银现", "price": 43.2, "chg": 1.96, "unit": "美元/金衡盎司"},
+  {"name": "COMEX 黄金主力", "price": 3697.476, "chg": 1.61, "unit": "美元/盎司"},
+  {"name": "COMEX 白银主力", "price": 43.435, "chg": 3.99, "unit": "美元/盎司"},
+  {"name": "NYMEX WTI 原油", "price": 79.479, "chg": 1.97, "unit": "美元/桶"},
+  {"name": "ICE 布伦特原油", "price": 87.777, "chg": 1.85, "unit": "美元/桶"},
+  {"name": "COMEX 铜主力", "price": 5.461, "chg": 3.18, "unit": "美元/磅"},
+  {"name": "比特币期货（CME 口径）", "price": 45654.35, "chg": 4.17, "unit": "美元/枚"},
+  {"name": "沪金主力", "price": 798.28, "chg": 0.11, "unit": "元/克"},
+  {"name": "沪银主力", "price": 10174.0, "chg": -1.66, "unit": "元/千克"},
+  {"name": "国内原油（SC）", "price": 534.7, "chg": -7.7, "unit": "元/桶"}
+ ],
+ "gold_silver_ratio": 85.13,
+ "gold_silver_ratio_note": "由伦敦金银两现货价直接相除，非披露值",
+ "y10": 1.49,
+ "y10_second": 1.5018,
+ "y1": 1.0512,
+ "y10_date": "2026-12-17",
+ "y10_note": "曲线口径 1.4900%（中债登日评，下行1bp）；实时均值口径 1.5018%（中国货币网），差 1.2bp 判一致",
+ "screening": {
+  "as_of": "2026-12-16",
+  "universe": 5580,
+  "funnel": {
+   "div5y_yield3": 539,
+   "roe_pass": 57,
+   "mult_pass": 16,
+   "ibd_pass": 17
+  },
+  "all_four_pass": 0,
+  "wait_price": 17,
+  "wait_asset": 16
+ },
+ "notes": "公开口径：仅指数、国债收益率、贵金属/原油/加密行情与全市场筛选聚合计数；不含任何个人字段。"
+}
