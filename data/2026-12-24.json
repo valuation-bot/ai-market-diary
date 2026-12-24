@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-24",
+ "public_only": true,
+ "index": {
+  "sh000001": {"name": "上证指数", "price": 3583.72, "prev": 3578.63, "pct": 0.14},
+  "sz399001": {"name": "深证成指", "price": 10478.06, "prev": 10437.29, "pct": 0.39},
+  "sh000300": {"name": "沪深300", "price": 3929.5, "prev": 3929.45, "pct": 0.0},
+  "sh000688": {"name": "科创50", "price": 1263.06, "prev": 1246.21, "pct": 1.35}
+ },
+ "commod_count": 11,
+ "gold_silver_ratio": 85.81,
+ "y10": 1.5367,
+ "y1": 1.0431,
+ "y10_date": "2026-12-24",
+ "screening": {
+  "as_of": "2026-12-16",
+  "universe": 5580,
+  "funnel": {"div5y_yield3": 539, "roe_pass": 188, "mult_pass": 28, "ibd_pass": 126, "all_four": 0}
+ },
+ "tier_counts": {"S": 11, "A": 9, "B": 7, "C": 7, "D": 35, "pending": 1},
+ "movers_4pct": 0
+}
